@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>StarnutriWeb</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root></app-root>
+ <div id="loader">
+  <div class="loader-content">
+    <div class="circle-loader">
+      <img src="logo.png" alt="StarNutri" class="loader-star">
+      <span class="loader-percentage">0%</span>
+      <svg class="progress-ring" width="180" height="180">
+        <circle class="progress-ring__circle" stroke="#ffdd57" stroke-width="8" fill="transparent" r="80" cx="90" cy="90"/>
+      </svg>
+    </div>
+    <p>Cargando experiencia saludable...</p>
+  </div>
+</div>
+
+
+<script>
+  window.addEventListener("load", function(){
+    const loader = document.getElementById("loader");
+    loader.classList.add("hide");
+  });
+</script>
+
+
+</body>
+</html>
